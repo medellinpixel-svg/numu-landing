@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Casa de Numú — Mentores con IA para acompañarte, meditar y aprender</title>
+  <meta name="description" content="Mentores con IA para acompañarte, reflexionar, meditar y aprender a tu ritmo. Chat con 6 mentores, lecciones guiadas, meditación, Bosque inmersivo y diario. Próximamente en Google Play." />
+  <meta name="theme-color" content="#0a1710" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="La Casa de Numú" />
+  <meta property="og:description" content="Un espacio tranquilo para cuidarte: mentores con IA, lecciones guiadas, meditación y un Bosque para concentrarte." />
+  <meta property="og:image" content="img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="La Casa de Numú, inicio">
+        <img src="img/favicon.svg" width="32" height="32" alt="" />
+        <span class="brand-name">La Casa de Numú</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#mentores">Mentores</a>
+        <a href="#estudio">Estudio</a>
+        <a href="#bosque">Meditar y Bosque</a>
+        <a href="#planes">Planes</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <button class="btn-small" type="button" data-open-notify>Avísame</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== HERO ===== -->
+    <section id="inicio" class="hero">
+      <div class="hero-video-wrap" aria-hidden="true">
+        <video id="heroVideo" class="hero-video" muted loop playsinline preload="metadata" poster="media/casa.webp">
+          <source src="media/casa.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <button id="toggleVideoBtn" class="video-toggle" type="button">⏸ Pausar fondo</button>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="coming-pill">🌿 Próximamente en Google Play</span>
+          <h1 class="hero-title">Un espacio tranquilo para cuidarte</h1>
+          <p class="hero-subtitle">
+            Conversa con mentores virtuales, escribe tu diario, medita y aprende con lecciones guiadas. Todo a tu ritmo, entre luz y bosque.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn-primary" type="button" data-open-notify>Avísame cuando salga</button>
+            <div class="google-play-badge" role="img" aria-label="Próximamente en Google Play">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3.6 2.3C3.2 2.7 3 3.3 3 4.1V19.9C3 20.7 3.2 21.3 3.6 21.7L3.8 21.8L12.7 12.9V12.7V12.5L3.8 3.6L3.6 2.3Z" fill="#B8D4A8" />
+                <path d="M15.6 15.8L12.7 12.9V12.7V12.5L15.6 9.6L15.8 9.7L19.2 11.7C20.2 12.2 20.2 13.2 19.2 13.7L15.8 15.7L15.6 15.8Z" fill="#E5CE8F" />
+                <path d="M15.8 15.7L12.7 12.7L3.6 21.7C4 22.1 4.6 22.1 5.4 21.7L15.8 15.7Z" fill="#A3D977" />
+                <path d="M15.8 9.7L5.4 3.7C4.6 3.3 4 3.3 3.6 3.7L12.7 12.7L15.8 9.7Z" fill="#F3E4B5" />
+              </svg>
+              <div class="play-meta">
+                <span class="play-soon">Próximamente en</span>
+                <span class="play-store">Google Play</span>
+              </div>
+            </div>
+          </div>
+
+          <ul class="hero-points">
+            <li>6 mentores con personalidad propia</li>
+            <li>50 clases guiadas</li>
+            <li>Español e inglés</li>
+          </ul>
+        </div>
+
+        <!-- Maqueta de la app: mismas pestañas, textos y colores que la app -->
+        <div class="phone-frame" role="group" aria-label="Vista previa de la aplicación">
+          <div class="phone-screen">
+            <div class="phone-status" aria-hidden="true"><span>La Casa de Numú</span><span class="dot-online"></span></div>
+
+            <div class="phone-tabs" role="tablist" aria-label="Secciones de la app">
+              <button class="phone-tab-btn is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-inicio" data-tab="inicio">Inicio</button>
+              <button class="phone-tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-estudio" data-tab="estudio">Estudio</button>
+              <button class="phone-tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-meditar" data-tab="meditar">Meditar</button>
+              <button class="phone-tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-bosque" data-tab="bosque">Bosque</button>
+            </div>
+
+            <div id="panel-inicio" class="phone-panel is-active" role="tabpanel">
+              <p class="phone-greeting">Buenas tardes</p>
+              <p class="phone-label">Estado de ánimo</p>
+              <div class="mood-row" aria-hidden="true">
+                <span>😔</span><span>😐</span><span class="is-on">🙂</span><span>😊</span><span>🤩</span>
+              </div>
+              <p class="phone-label">Tu mentor recomendado:</p>
+              <div class="rec-card">
+                <img src="img/mentor-hana.webp" alt="" width="46" height="46" loading="lazy" />
+                <div><strong>Hanna</strong><span>Inteligencia emocional y autocompasión</span></div>
+              </div>
+              <p class="phone-label">Tus mentores</p>
+              <div class="avatar-row" aria-hidden="true">
+                <img src="img/mentor-aurora.webp" alt="" width="40" height="40" loading="lazy" />
+                <img src="img/mentor-bohindra.webp" alt="" width="40" height="40" loading="lazy" />
+                <img src="img/mentor-marco.webp" alt="" width="40" height="40" loading="lazy" />
+                <img src="img/mentor-hana.webp" alt="" width="40" height="40" loading="lazy" />
+                <img src="img/mentor-atlas.webp" alt="" width="40" height="40" loading="lazy" />
+                <img src="img/mentor-sora.webp" alt="" width="40" height="40" loading="lazy" />
+              </div>
+              <div class="quick-list" aria-hidden="true">
+                <span>🌱 Avatar y raíces</span>
+                <span>📓 Historial</span>
+                <span>🔔 Recordatorios</span>
+              </div>
+            </div>
+
+            <div id="panel-estudio" class="phone-panel" role="tabpanel" hidden>
+              <p class="phone-greeting">Estudio</p>
+              <p class="phone-label">Lecciones guiadas · gana raíces 🌱</p>
+              <div class="lesson-card" style="--accent:#9C82B3">
+                <img src="img/mentor-bohindra.webp" alt="" width="38" height="38" loading="lazy" />
+                <div><strong>La pausa tranquila antes de hablar o decidir</strong><span>Bohindra · 4 min</span></div>
+              </div>
+              <div class="lesson-card" style="--accent:#B58E4F">
+                <img src="img/mentor-atlas.webp" alt="" width="38" height="38" loading="lazy" />
+                <div><strong>El buen ánimo como chispa del día</strong><span>Atlas · 4 min</span></div>
+              </div>
+              <div class="lesson-card" style="--accent:#B86B7E">
+                <img src="img/mentor-sora.webp" alt="" width="38" height="38" loading="lazy" />
+                <div><strong>El regalo sencillo de una respiración consciente</strong><span>Sora · 4 min</span></div>
+              </div>
+              <div class="level-row" aria-hidden="true"><span class="is-on">Básico</span><span>Intermedio</span><span>Avanzado</span></div>
+            </div>
+
+            <div id="panel-meditar" class="phone-panel" role="tabpanel" hidden>
+              <p class="phone-greeting">Meditar</p>
+              <p class="phone-label">Respira. Deja crecer tu calma.</p>
+              <div class="mini-ring"><time>05:00</time><small>Cuencos Tibetanos</small></div>
+              <span class="mini-pill-cta">Iniciar</span>
+              <p class="phone-label center">Respiración ⌄</p>
+            </div>
+
+            <div id="panel-bosque" class="phone-panel panel-video" role="tabpanel" hidden>
+              <img class="panel-video-img" src="media/bosque-luz.webp" alt="" width="540" height="960" loading="lazy" />
+              <div class="panel-video-caption">
+                <span>Sonidos del Bosque</span>
+                <h4>Luz entre Hojas 🌿</h4>
+                <p>Rayos suaves, hojas al viento y calma profunda.</p>
+                <div class="mini-bosque-bar"><span></span></div>
+              </div>
+            </div>
+
+            <div class="phone-nav" aria-hidden="true">
+              <span class="active-nav" data-nav="inicio">Inicio</span>
+              <span data-nav="estudio">Estudio</span>
+              <span data-nav="meditar">Meditar</span>
+              <span data-nav="bosque">Bosque</span>
+              <span>Perfil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENTORES ===== -->
+    <section id="mentores" class="section reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">Acompañamiento</span>
+        <h2 class="section-title">Tus 6 mentores</h2>
+        <p class="section-desc">Cada mentor tiene su propio estilo y enfoque, y te acompaña con preguntas, ideas y ejercicios. Las respuestas las genera inteligencia artificial.</p>
+      </div>
+
+      <div class="mentors-grid">
+        <article class="mentor-card" style="--accent:#4A6984">
+          <div class="mentor-photo"><img src="img/mentor-aurora.webp" alt="Retrato de Aurora, mentora de psicología" width="720" height="1010" loading="lazy" /></div>
+          <div class="mentor-body">
+            <h3 class="mentor-name">Aurora</h3>
+            <p class="mentor-role">Psicología basada en evidencia</p>
+            <p class="mentor-tagline">Crecimiento personal respaldado científicamente</p>
+            <p class="mentor-bio">Te ayuda a observar tus pensamientos y emociones con claridad y a probar herramientas prácticas de autorregulación.</p>
+            <p class="mentor-meta">9 clases guiadas</p>
+          </div>
+        </article>
+
+        <article class="mentor-card" style="--accent:#9C82B3">
+          <div class="mentor-photo"><img src="img/mentor-bohindra.webp" alt="Retrato de Bohindra, mentor de guía espiritual" width="720" height="1010" loading="lazy" /></div>
+          <div class="mentor-body">
+            <h3 class="mentor-name">Bohindra</h3>
+            <p class="mentor-role">Guía espiritual y reflexión</p>
+            <p class="mentor-tagline">Conexión interior y serenidad del alma</p>
+            <p class="mentor-bio">Inspirado en tradiciones de sabiduría y contemplación. Te invita a observar con calma, hacerte buenas preguntas y encontrar tu propia serenidad.</p>
+            <p class="mentor-meta">9 clases guiadas</p>
+          </div>
+        </article>
+
+        <article class="mentor-card" style="--accent:#A17A63">
+          <div class="mentor-photo"><img src="img/mentor-marco.webp" alt="Retrato de Marco, mentor de filosofía estoica" width="720" height="1010" loading="lazy" /></div>
+          <div class="mentor-body">
+            <h3 class="mentor-name">Marco</h3>
+            <p class="mentor-role">Filosofía y estoicismo</p>
+            <p class="mentor-tagline">Firmeza, templanza y dicotomía del control</p>
+            <p class="mentor-bio">Inspirado en el estoicismo de Marco Aurelio, Séneca y Epicteto. Te ayuda a distinguir lo que depende de ti de lo que no.</p>
+            <p class="mentor-meta">9 clases guiadas</p>
+          </div>
+        </article>
+
+        <article class="mentor-card" style="--accent:#6E9C7C">
+          <div class="mentor-photo"><img src="img/mentor-hana.webp" alt="Retrato de Hanna, mentora de inteligencia emocional" width="720" height="1010" loading="lazy" /></div>
+          <div class="mentor-body">
+            <h3 class="mentor-name">Hanna</h3>
+            <p class="mentor-role">Inteligencia emocional y autocompasión</p>
+            <p class="mentor-tagline">Sentir sin juzgar, sanar con calma</p>
+            <p class="mentor-bio">Te enseña que ninguna emoción es mala, a escucharte sin juzgar y a reconocer el valor de pedir ayuda.</p>
+            <p class="mentor-meta">7 clases guiadas</p>
+          </div>
+        </article>
+
+        <article class="mentor-card" style="--accent:#B58E4F">
+          <div class="mentor-photo"><img src="img/mentor-atlas.webp" alt="Retrato de Atlas, mentor de hábitos y motivación" width="720" height="1010" loading="lazy" /></div>
+          <div class="mentor-body">
+            <h3 class="mentor-name">Atlas</h3>
+            <p class="mentor-role">Hábitos, disciplina y motivación</p>
+            <p class="mentor-tagline">Construyendo tu mejor versión paso a paso</p>
+            <p class="mentor-bio">Te ayuda a dividir tus metas en pasos pequeños y a sostenerlos incluso en los días difíciles.</p>
+            <p class="mentor-meta">7 clases guiadas</p>
+          </div>
+        </article>
+
+        <article class="mentor-card" style="--accent:#B86B7E">
+          <div class="mentor-photo"><img src="img/mentor-sora.webp" alt="Retrato de Sora, mentora de meditación y mindfulness" width="720" height="1010" loading="lazy" /></div>
+          <div class="mentor-body">
+            <h3 class="mentor-name">Sora</h3>
+            <p class="mentor-role">Meditación y mindfulness</p>
+            <p class="mentor-tagline">Anclaje en el aquí y el ahora</p>
+            <p class="mentor-bio">Te acompaña a observar tu mente y tus emociones sin juzgarlas, a respirar y a volver al momento presente.</p>
+            <p class="mentor-meta">9 clases guiadas</p>
+          </div>
+        </article>
+      </div>
+      <p class="fineprint">Los mentores son personajes virtuales generados con inteligencia artificial. No son personas reales ni profesionales de la salud.</p>
+    </section>
+
+    <!-- ===== ESTUDIO / FUNCIONES ===== -->
+    <section id="estudio" class="section reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">Todo en un solo lugar</span>
+        <h2 class="section-title">Aprende, escribe, respira</h2>
+        <p class="section-desc">Un espacio sin saturación visual, con tonos de bosque, luz cálida y movimientos suaves.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">💬</span>
+          <h3 class="feature-title">Chat con tus mentores</h3>
+          <p class="feature-desc">Conversaciones fluidas con sugerencias rápidas y, si lo prefieres, dictado por voz. Al cerrar la sesión, un diario de gratitud.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">📖</span>
+          <h3 class="feature-title">Lecciones guiadas</h3>
+          <p class="feature-desc">50 clases en seis temarios, de nivel básico a avanzado. Recórrelas paso a paso con cada mentor y marca tu avance.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">📓</span>
+          <h3 class="feature-title">Diario y estado de ánimo</h3>
+          <p class="feature-desc">Anota cómo te sientes, mira tu semana en un panel sencillo y recibe resúmenes de tus entradas.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🌱</span>
+          <h3 class="feature-title">Raíces y avatar</h3>
+          <p class="feature-desc">Gana raíces al completar lecciones y úsalas para vestir a tu avatar con trajes, accesorios y fondos. Nada se compra con dinero.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🔔</span>
+          <h3 class="feature-title">Recordatorios</h3>
+          <p class="feature-desc">Activa un recordatorio diario a la hora que prefieras para volver a tu espacio de calma.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">☁️</span>
+          <h3 class="feature-title">Tus datos, tuyos</h3>
+          <p class="feature-desc">Inicia sesión con correo o Google para sincronizar. Puedes eliminar tu cuenta y tus datos desde la app en cualquier momento.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== MEDITAR Y BOSQUE ===== -->
+    <section id="bosque" class="section section-split reveal">
+      <div class="split-copy">
+        <span class="section-eyebrow">Meditar y Bosque</span>
+        <h2 class="section-title left">Un bosque para concentrarte</h2>
+        <p class="section-desc left">Un temporizador de meditación con anillo de luz, respiración guiada y un Bosque inmersivo: al presionar Play, los controles se desvanecen para que solo contemples.</p>
+
+        <ul class="sound-list" aria-label="Sonidos de meditación">
+          <li>🥣 Cuencos Tibetanos</li>
+          <li>🌧️ Lluvia Suave</li>
+          <li>🌊 Olas del Océano</li>
+          <li>🌌 Zumbido Zen</li>
+          <li>🤫 Silencio</li>
+        </ul>
+
+        <div class="track-list" role="tablist" aria-label="Escenas del Bosque">
+          <button class="track is-active" type="button" role="tab" aria-selected="true" data-src="media/bosque-luz.mp4" data-poster="media/bosque-luz.webp" data-title="Luz entre Hojas 🌿" data-sub="Rayos suaves, hojas al viento y calma profunda." data-cat="Sonidos del Bosque">
+            <span class="track-title">Luz entre Hojas 🌿</span>
+            <span class="track-meta">Sonidos del Bosque · 15:30</span>
+          </button>
+          <button class="track" type="button" role="tab" aria-selected="false" data-src="media/bosque-cuencos.mp4" data-poster="media/bosque-cuencos.webp" data-title="Cuencos en el Claro" data-sub="Vibraciones armónicas bajo la sombra de los árboles." data-cat="Música Relajante">
+            <span class="track-title">Cuencos en el Claro</span>
+            <span class="track-meta">Música Relajante · 10:00</span>
+          </button>
+          <button class="track" type="button" role="tab" aria-selected="false" data-src="media/bosque-arroyo.mp4" data-poster="media/bosque-arroyo.webp" data-title="Arroyo y Brisa" data-sub="Fluir sereno del agua para soltar la mente." data-cat="Naturaleza Viva">
+            <span class="track-title">Arroyo y Brisa</span>
+            <span class="track-meta">Naturaleza Viva · 12:00</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="bosque-player">
+        <video id="bosqueVideo" muted loop playsinline preload="none" poster="media/bosque-luz.webp" aria-label="Vista previa de la escena del Bosque">
+          <source src="media/bosque-luz.mp4" type="video/mp4" />
+        </video>
+        <div class="bosque-caption" aria-live="polite">
+          <span id="bosqueCat">Sonidos del Bosque</span>
+          <h3 id="bosqueTitle">Luz entre Hojas 🌿</h3>
+          <p id="bosqueSub">Rayos suaves, hojas al viento y calma profunda.</p>
+        </div>
+        <p class="bosque-note">Vista previa sin sonido. En la app, con música y sonidos de la naturaleza.</p>
+      </div>
+    </section>
+
+    <!-- ===== PLANES ===== -->
+    <section id="planes" class="section reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">Planes</span>
+        <h2 class="section-title">Empieza gratis, crece a tu ritmo</h2>
+        <p class="section-desc">Tres planes con topes claros. Los precios se publicarán al lanzamiento en Google Play.</p>
+      </div>
+
+      <div class="plans-grid">
+        <article class="plan-card">
+          <h3 class="plan-name">Gratis</h3>
+          <ul class="plan-list">
+            <li>💬 <strong>5</strong> mensajes al día</li>
+            <li>🔊 <strong>3</strong> respuestas con voz al mes</li>
+          </ul>
+        </article>
+        <article class="plan-card is-featured">
+          <h3 class="plan-name">Plus</h3>
+          <ul class="plan-list">
+            <li>💬 <strong>25</strong> mensajes al día</li>
+            <li>🔊 <strong>60</strong> respuestas con voz al mes</li>
+          </ul>
+        </article>
+        <article class="plan-card">
+          <h3 class="plan-name">Pro</h3>
+          <ul class="plan-list">
+            <li>💬 <strong>50</strong> mensajes al día</li>
+            <li>🔊 <strong>150</strong> respuestas con voz al mes</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fineprint">Si escribes algo que indique riesgo emocional, el mensaje nunca se bloquea ni cuenta para tu tope diario.</p>
+    </section>
+
+    <!-- ===== CONFIANZA ===== -->
+    <section id="confianza" class="section reveal">
+      <div class="trust-card">
+        <h2 class="trust-title">Una herramienta de bienestar, no un servicio médico</h2>
+        <p>La Casa de Numú es una herramienta de acompañamiento. No ofrece diagnósticos ni tratamiento y no sustituye a un profesional de la salud. Si estás en crisis o piensas en hacerte daño, contacta a los servicios de emergencia o a una línea de ayuda de tu país.</p>
+        <p><a href="privacidad.html">Política de privacidad</a></p>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">Preguntas frecuentes</span>
+        <h2 class="section-title">Lo que más nos preguntan</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>¿Los mentores son personas reales?</summary>
+          <p>No. Son mentores virtuales y sus respuestas las genera inteligencia artificial. Cada uno tiene su propio estilo y enfoque.</p>
+        </details>
+        <details>
+          <summary>¿Puede reemplazar a un psicólogo o terapeuta?</summary>
+          <p>No. La Casa de Numú es una herramienta de bienestar y acompañamiento. No es un servicio médico ni de salud mental y no ofrece diagnóstico ni tratamiento.</p>
+        </details>
+        <details>
+          <summary>¿En qué idiomas está?</summary>
+          <p>En español e inglés, con modo claro y oscuro.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa con mis datos?</summary>
+          <p>Puedes iniciar sesión con correo o Google para sincronizar tu información, y eliminar tu cuenta y tus datos desde la app cuando quieras. Lee la <a href="privacidad.html">política de privacidad</a>.</p>
+        </details>
+        <details>
+          <summary>¿Cuándo estará disponible?</summary>
+          <p>Estamos ultimando los detalles para publicarla en Google Play. Déjanos tu aviso y serás de las primeras personas en enterarte.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section id="google-play" class="section reveal">
+      <div class="cta-banner">
+        <span class="coming-pill">✨ Lanzamiento Android</span>
+        <h2>Próximamente en Google Play</h2>
+        <p>Muy pronto te acompañaremos en tu teléfono Android.</p>
+        <button class="btn-primary" type="button" data-open-notify>Quiero que me avisen</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> La Casa de Numú</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </footer>
+
+  <dialog id="notifyDialog" class="verdor-dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-head">
+      <h3 id="dialogTitle">Próximamente en Google Play</h3>
+      <button id="closeDialogBtn" class="dialog-close" type="button" aria-label="Cerrar">✕</button>
+    </div>
+    <p class="dialog-text" id="dialogText">Déjanos tu correo para avisarte el día del lanzamiento en Android.</p>
+    <form id="notifyForm" class="dialog-form">
+      <label class="sr-only" for="notifyEmail">Correo electrónico</label>
+      <input id="notifyEmail" type="email" required autocomplete="email" placeholder="tu@correo.com" />
+      <button class="btn-primary" type="submit">Unirme a la lista</button>
+      <p id="notifyFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
