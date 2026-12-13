@@ -1,0 +1,7 @@
+# Revisión semanal de las acciones de GitHub que usa el despliegue.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

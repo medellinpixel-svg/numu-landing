@@ -23,8 +23,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # Se publica solo lo que forma el sitio: así un archivo suelto en la raíz del repo (notas, copias,
+      # configuraciones) nunca queda público por accidente.
+      - name: Preparar carpeta del sitio
+        run: |
+          mkdir _site
+          cp index.html privacidad.html styles.css app.js config.js _site/
+          cp -r img media fonts _site/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
