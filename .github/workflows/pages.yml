@@ -30,7 +30,7 @@ jobs:
           mkdir _site
           cp index.html privacidad.html styles.css app.js config.js _site/
           cp -r img media fonts _site/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deployment
