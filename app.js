@@ -105,7 +105,10 @@ function feedback(msg, isError = false) {
 notifyForm?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const email = emailInput.value.trim();
-  if (!email) return;
+  if (!email || email.length > 254) return;
+  // Campo trampa: si un bot lo rellena, se simula el éxito sin enviar nada.
+  const trap = document.getElementById('notifyWebsite');
+  if (trap && trap.value) { feedback('🌿 ¡Gracias! Te avisaremos cuando estemos en Google Play.'); return; }
 
   if (cfg.waitlistEndpoint) {
     feedback('Enviando…');

@@ -411,3 +411,8 @@ a { color: var(--sunbeam-gold); }
   .google-play-badge { justify-content: center; }
   .video-toggle { right: 0.75rem; bottom: 0.75rem; }
 }
+
+/* Formulario de la lista de espera: campo trampa (oculto para personas) y aviso de privacidad */
+.hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form-consent { margin: 0.2rem 0 0; font-size: 0.78rem; color: var(--sage-secondary); }
+.form-consent a { color: var(--sunbeam-gold); }
